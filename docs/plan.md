@@ -1514,3 +1514,15 @@ R_옛한글(`tmp/c_hangul/r_old_hangul.json`): R_한글(대리 현대 음절의 
 - 1.2.1 released (Lumi 2026-11-21): the doubled yeorinhieut fix only.
 - The 1.2 variable font on Windows (Lumi 2026-11-25): VS Code had not read it, and after a sign-out and sign-in it
   reads it. Nothing wrong with the font: Windows had not loaded the newly registered per-user font yet.
+- Kanji grey at small sizes (Lumi 2026-11-25, "曜 駅 darker than the Hangul at 20px"): measured at 14-28px, the ink of
+  each kanji against the Hangul's, by stroke count, beside Noto Sans CJK KR. At 400, 7-18 strokes stood 5-8% darker
+  than Noto's balance (1.51 / 1.72 / 1.77 against 1.43 / 1.59 / 1.70), 19 and more matched, 700 was lighter than Noto
+  everywhere, and against the kana Kkomi was lighter than Noto Sans JP at every size. So the pen of 7-18 strokes is 7%
+  thinner at 100 and 400 only (kanji_new.LIGHT_TRIM 0.93, eased in over 5-8 and out over 17-20 strokes; the heavy
+  masters' shares divided back, so 700-900 are unchanged). After: 1.39 / 1.60 / 1.68.
+- Korean full-form hanja (Lumi 2026-11-25): the font had the Joyo forms only (駅 処), so Korean text with 驛 處 showed
+  blanks. Added the KS X 1001 hanja Joyo lacks, 2,805, plus U+96B8 隸 (the unified form of KS's U+F9B8, not in KS's
+  own list): `ks_hanja_new.json`, drawn by kanji_new.py the same way as the Joyo kanji (GlyphWiki's -j glyph first).
+  KS's 268 compatibility ideographs (U+F900-FA0B) map to their unified glyphs (make20). All 4,888 KS hanja in every
+  style; 4,946 kanji in all. The cut/merge check flags the new ones at the Joyo rate (41% / 42% against 46% / 40%);
+  the 48 worst read cleanly at 72px.
