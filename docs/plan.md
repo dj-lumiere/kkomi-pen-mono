@@ -1512,3 +1512,5 @@ R_옛한글(`tmp/c_hangul/r_old_hangul.json`): R_한글(대리 현대 음절의 
   doubled ꥼ (ᅙᅙ) had its first ㆆ changed twice (into ㅇ) and its second left a ㅎ. old_table now applies each
   change (ᅀ ᅌ ᅙ) to its own part.
 - 1.2.1 released (Lumi 2026-11-21): the doubled yeorinhieut fix only.
+- The 1.2 variable font on Windows (Lumi 2026-11-25): VS Code had not read it, and after a sign-out and sign-in it
+  reads it. Nothing wrong with the font: Windows had not loaded the newly registered per-user font yet.
