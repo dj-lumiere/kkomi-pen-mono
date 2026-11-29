@@ -1526,3 +1526,13 @@ R_옛한글(`tmp/c_hangul/r_old_hangul.json`): R_한글(대리 현대 음절의 
   KS's 268 compatibility ideographs (U+F900-FA0B) map to their unified glyphs (make20). All 4,888 KS hanja in every
   style; 4,946 kanji in all. The cut/merge check flags the new ones at the Joyo rate (41% / 42% against 46% / 40%);
   the 48 worst read cleanly at 72px.
+- More characters (Lumi 2026-11-30, the check build's coverage by set and block): JIS X 0208's 13 missing non-kanji,
+  JIS level-1 kanji still missing (201), two blanks and the coding symbols. 々 〆 〇 〒 ゝ ゞ ヽ ヾ and the 201 kanji
+  through kanji_new.py like every kanji (`kanji_more.json`), ◯ full width on 〇's drawing (kana_r). `extra20.py`
+  composes ⌘ ⌥ ⇧ ⌃ ⏎ ↵ ⌫ ⌦ ⇥ ⎋ ↩ ↪ ⇄ ⇅ ⇐ ≈ ≢ ∅ ∉ ∘ ⊕ ⊗ ⟨ ⟩ ⟦ ⟧ ⁇ ≦ ≧ ♯ − half width in the table's frame from the
+  nearest glyphs' upright lines (→ ○ o [ ? ≡ ∈ ~ ≤), the italic slanted as italic20 slants; ⇅ drawn on its own (two
+  narrowed arrows merged at 700), ⟦ ⟧'s second stem 160 in (closer closed at 700). U+3164 Hangul filler (full
+  width) and U+2800 braille blank (half width) as empty glyphs. make20 takes a new glyph's advance from its table
+  entry. Now KS X 1001, JIS X 0208 and JIS level 1 are complete in every style; 5,155 kanji.
+- Build memory: with 5,155 kanji the fonts stage (make20) holds about 23 GB and its workers share it; six workers
+  took the machine to 0 GB free, three too. Run the chain with WORKERS=2 (lowest free 23 GB).
