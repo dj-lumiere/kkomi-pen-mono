@@ -1536,3 +1536,9 @@ R_옛한글(`tmp/c_hangul/r_old_hangul.json`): R_한글(대리 현대 음절의 
   entry. Now KS X 1001, JIS X 0208 and JIS level 1 are complete in every style; 5,155 kanji.
 - Build memory: with 5,155 kanji the fonts stage (make20) holds about 23 GB and its workers share it; six workers
   took the machine to 0 GB free, three too. Run the chain with WORKERS=2 (lowest free 23 GB).
+- 1.3.0 released (Lumi 2026-11-30): the KS X 1001 hanja (2,806 more, the 268 compatibility ideographs on their
+  unified glyphs), JIS level 1 complete (201 more) and JIS X 0208's 々 〆 〇 〒 ゝ ゞ ヽ ヾ ◯ ≦ ≧ ♯ −, 7-18 stroke kanji
+  7% lighter at 400 and below, the coding symbols of extra20.py, U+3164 and U+2800 blanks. 5,155 kanji, 25,391
+  glyphs. Audit against 1.2.1: nothing lost, 3,317 gained, no new ink past the cell or the line; 42 new hanja whose
+  ink at 900 is 0.2-2.4% under 800 (the class already accepted in 1.2). The homepage's lists and hover names taken
+  again from the font (tmp/exp20/page_update13.py), the kanji listed in three groups.
