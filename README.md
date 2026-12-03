@@ -7,7 +7,7 @@
 - 굵기 100~900의 가변 폰트입니다. 굵기는 펜의 굵기이고, 모든 문자가 같은 펜 표를 씁니다(400은 68, 700은 104, 900은 128). 모든 문자가 900까지 굵어집니다.
 - 현대 한글 11,172자와 옛한글(첫가끝 자모를 이어 쓴 모든 조합, 채움 문자 포함)을 같은 조합기로 그립니다.
 - 한자 5,155자와 가나가 있습니다. KS X 1001(한국 한자 4,888자 포함)과 JIS X 0208 제1수준을 모두 담았습니다.
-- 16진 숫자 평자(U+F100~F10F)와 갖은자(U+F110~F11F)가 들어 있습니다. [DisplayGalmuri](https://github.com/dj-lumiere/display-galmuri)와 같은 모양을 펜으로 그렸고, 라틴 대문자와 높이가 같습니다.
+- 16진 숫자 평자(U+F100~F10F)가 들어 있습니다. [DisplayGalmuri](https://github.com/dj-lumiere/display-galmuri)와 같은 모양을 펜으로 그렸고, 라틴 대문자와 높이가 같습니다.
 - 정적 폰트 18벌(100~900 × 똑바름·이탤릭)과 가변 폰트 2벌이 있습니다.
 - [웹에서 미리보기](https://dj-lumiere.github.io/kkomi-pen-mono/) · [내려받기](https://github.com/dj-lumiere/kkomi-pen-mono/releases/latest)
 
